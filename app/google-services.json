@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "50706962275",
+    "firebase_url": "https://brickbyte-eb358-default-rtdb.firebaseio.com",
+    "project_id": "brickbyte-eb358",
+    "storage_bucket": "brickbyte-eb358.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50706962275:android:6b25e55d9d30e2e5b9a556",
+        "android_client_info": {
+          "package_name": "com.example.BrickByte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNvhd2-mCEjbyETCuJ7z359qoHMM39ieQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:50706962275:android:c97242200b574f2db9a556",
+        "android_client_info": {
+          "package_name": "com.example.brickbyte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNvhd2-mCEjbyETCuJ7z359qoHMM39ieQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
